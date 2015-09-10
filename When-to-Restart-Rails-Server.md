@@ -1,0 +1,3 @@
+1. After installing a new gem
+2. After a db:migrate
+3. ...
