@@ -1,3 +1,5 @@
+Link to Documentation: https://github.com/plataformatec/simple_form
+
 Be sure to have a copy of the Bootstrap stylesheet available on your application, you can get it on http://getbootstrap.com/.
 
   Inside your views, use the 'simple_form_for' with one of the Bootstrap form
